@@ -22,6 +22,10 @@ import makefun_bars  # noqa: E402
 # calm climber ahead of a jumpy one, and the one-percent fast-gain
 # floor stops the bot churning on noise that only looks like a
 # trend because the pool is thin and the hour was quiet.
+# Second look, same morning: four names rather than three spreads
+# a single bad hour across the book without diluting the signal,
+# and a six-bar review is frequent enough to leave a fading name
+# before the slow window has finished agreeing that it faded.
 FAST = 18          # hours of momentum that must be positive
 SLOW = 72          # hours of trend that must agree
 REVIEW = 6         # bars between portfolio reviews
