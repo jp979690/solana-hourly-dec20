@@ -18,6 +18,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "vendor"))
 import makefun_bars  # noqa: E402
 
+# Revision pass, 20 December: the volatility divisor keeps a
+# calm climber ahead of a jumpy one, and the one-percent fast-gain
+# floor stops the bot churning on noise that only looks like a
+# trend because the pool is thin and the hour was quiet.
 FAST = 18          # hours of momentum that must be positive
 SLOW = 72          # hours of trend that must agree
 REVIEW = 6         # bars between portfolio reviews
